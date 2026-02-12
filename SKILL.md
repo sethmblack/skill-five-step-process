@@ -1,10 +1,9 @@
 ---
 name: five-step-process
-description: 'Systematically achieve any goal by working through Ray Dalio''s framework:
-  goals, problems, diagnosis, design, and execution.'
+description: 'Systematically achieve any goal by working through Ray Dalio''s framework: goals, problems, diagnosis, design, and execution.'
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - five-step-process
