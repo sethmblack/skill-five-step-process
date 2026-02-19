@@ -3,8 +3,9 @@ name: five-step-process
 description: 'Systematically achieve any goal by working through Ray Dalio''s framework: goals, problems, diagnosis, design, and execution.'
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.4014
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - five-step-process
 - writing
